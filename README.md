@@ -5,6 +5,7 @@
   </picture>
 </p>
 
+
 <p>
   <a href="https://calendly.com/franzewilliamcalleja/meet-with-me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-call-dark.svg" /><img src="assets/btn-call-light.svg" alt="Book a call" /></picture></a>
   <a href="mailto:franzewilliamcalleja@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" alt="Send email" /></picture></a>
